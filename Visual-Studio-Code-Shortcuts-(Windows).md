@@ -4,6 +4,9 @@
 |--------------------------|----------------------------------|
 |Command Palette           | `CTRL` + `SHIFT` + P **or** `F1` |
 |Settings                  | `CTRL` + ,                       |
+|Zoom UI Increase          | `CTRL` + +                       |
+|Zoom UI Decrease          | `CTRL` + -                       |
+|Toggle Fullscreen         | `F11`                            |
 
 
 # Sidebar Shortcuts
@@ -19,13 +22,13 @@
 
 # Terminal Shortcuts
 
-|  Action                  |   Shortcut           |
-|--------------------------|----------------------|
-|Toggle Terminal           | `CTRL` + ,           |
-|New Terminal              | `CTRL` + `SHIFT` + , |
-|Split Terminal            | `CTRL` + `SHIFT` + 5 |
-|Go to Right Terminal      | `ALT` + →            |
-|Go to Left Terminal       | `ALT` + ←            |
+|  Action                  |   Shortcut                   |
+|--------------------------|------------------------------|
+|Toggle Terminal           | `CTRL` + J                   |
+|New Terminal              | `CTRL` + `SHIFT` + ,         |
+|Split Terminal            | `CTRL` + `SHIFT` + 5         |
+|Go to Right Terminal      | `ALT` + →                    |
+|Go to Left Terminal       | `ALT` + ←                    |
 
 # Code Window Shortcuts
 
