@@ -8,6 +8,16 @@
 |Zoom UI Decrease          | `CTRL` + -                       |
 |Toggle Fullscreen         | `F11`                            |
 
+# GO TO Shortcuts
+
+|  Action                  |   Shortcut                       |
+|--------------------------|----------------------------------|
+|Go To File                | `CTRL` + P                       |
+|Go To Symbol in Workspace | `CTRL` + T                       |
+|Go To Symbol in Editor    | `CTRL` + `SHIFT` + O             |
+|Back                      | `ALT` + ←                        |
+|Forward                   | `ALT` + →                        |
+|Last Edit Location        | `CTRL` + K + Q                   |
 
 # Sidebar Shortcuts
 
