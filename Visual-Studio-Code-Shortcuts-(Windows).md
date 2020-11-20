@@ -26,3 +26,17 @@
 |Split Terminal            | `CTRL` + `SHIFT` + 5 |
 |Go to Right Terminal      | `ALT` + →            |
 |Go to Left Terminal       | `ALT` + ←            |
+
+# Code Window Shortcuts
+
+|  Action                         |   Shortcut                       |
+|---------------------------------|----------------------------------|
+|Move Selected Lines Up           | `ALT` + ↑                        |
+|Move Selected Lines Down         | `ALT` + ↓                        |
+|Duplicate Selected Lines Up      | `SHIFT` + `ALT` + ↑              |
+|Duplicate Selected Lines Down    | `SHIFT` + `ALT` + ↓              |
+|Add Indent to Selected text      | `CTRL` + ]                       |
+|Remove Indent from Selected text | `CTRL` + [                       |
+|Format Document                  | `SHIFT` + `ALT` + F              |
+|Comment Multiple Lines           | `CTRL` + / **or** `CTRL` + K + C |
+|Drop Multiple Cursors            | `CTRL` + `Click`                 |
