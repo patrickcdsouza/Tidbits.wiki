@@ -1,1 +1,2 @@
-- (p)npm view webpack@5.94.0
+- Get the download URL for a (P)NPM package
+  - (p)npm view webpack@5.94.0
