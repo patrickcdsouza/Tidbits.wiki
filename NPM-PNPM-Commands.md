@@ -1,0 +1,1 @@
+- (p)npm view webpack@5.94.0
